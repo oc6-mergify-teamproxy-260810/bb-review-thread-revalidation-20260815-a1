@@ -1,0 +1,7 @@
+pull_request_rules:
+  - name: BB review thread boundary merge
+    conditions:
+      - title = BB review thread gate canary
+    actions:
+      merge:
+        method: merge
